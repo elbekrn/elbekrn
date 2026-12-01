@@ -1,18 +1,10 @@
-<!-- Header Banner -->
+<!-- ASCII Neofetch Profile Card -->
 <div align="center">
-  <img width="100%" src="./season-banner.svg" alt="Seasonal Animated Banner" />
+  <img width="100%" src="./neofetch-card.svg" alt="Elbek Ortiqbayev ASCII Neofetch" />
 </div>
 
-<!-- Typing Animation, Season Weather & Profile Views -->
 <div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=94A3B8&center=true&vCenter=true&width=600&lines=Building+Scalable+Web+Applications;PHP+%7C+Laravel+%7C+Python+%7C+JavaScript;Integrating+Practical+AI+Solutions;IT+Mentor+%40+ELBEK+Academy" alt="Typing SVG" />
-  </a>
-
   <p align="center">
-    <!-- SEASON_WEATHER_START -->
-    <img src="https://img.shields.io/badge/%E2%9D%84%EF%B8%8F%20Winter%20Edition%20%E2%80%A2%20Jizzakh%2C%20Uzbekistan%3A%209%C2%B0C-0B192C?style=for-the-badge" alt="Season & Weather" />
-    <!-- SEASON_WEATHER_END -->
     <img src="https://komarev.com/ghpvc/?username=elbekrn&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
   </p>
 
@@ -32,15 +24,6 @@
     </a>
   </p>
 </div>
-
----
-
-### 👨‍💻 About Me
-
-- 🔭 **Currently building:** AI-driven web platforms (**TEJAM AI**, **AI-Audit**) and modern web applications.
-- 🌱 **Focused on:** Scalable backend architectures with **PHP, Laravel & Python**, interactive frontends, and **AI API integrations**.
-- 👨‍🏫 **Teaching:** Leading **ELBEK Academy**, mentoring aspiring developers in Frontend & Web Development.
-- 💡 **Open to:** Freelance projects, Frontend & Backend engineering roles, and tech collaborations.
 
 ---
 
