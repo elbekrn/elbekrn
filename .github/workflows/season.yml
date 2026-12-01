@@ -17,20 +17,65 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Generate Seasonal Banner & Weather
+      - name: Generate Animated Seasonal SVG & Weather
         run: |
           python3 -c '
-          import datetime, urllib.request, json, re
+          import datetime, urllib.request, urllib.parse, json, re, random
 
           month = datetime.datetime.utcnow().month
+          random.seed(42)
+
           if month in [12, 1, 2]:
-              season, emoji, bg, accent, tagline = "Winter Edition", "❄️", "0B192C", "7DD3FC", "❄️+Winter+Vibes+•+Coding+in+the+Cold"
+              season, emoji, bg1, bg2, accent, sub = "Winter Edition", "❄️", "#091326", "#1E3A8A", "#7DD3FC", "Winter Vibes • Coding in the Snow"
+              particles = ""
+              for i in range(35):
+                  x = random.randint(10, 890)
+                  r = random.uniform(2, 5)
+                  dur = random.uniform(4, 9)
+                  delay = random.uniform(0, 5)
+                  particles += f"<circle cx=\"{x}\" cy=\"-10\" r=\"{r:.1f}\" fill=\"#FFFFFF\" opacity=\"0.85\"><animate attributeName=\"cy\" from=\"-10\" to=\"210\" dur=\"{dur:.1f}s\" begin=\"{delay:.1f}s\" repeatCount=\"indefinite\"/><animate attributeName=\"cx\" values=\"{x};{x+15};{x-10};{x}\" dur=\"{dur:.1f}s\" begin=\"{delay:.1f}s\" repeatCount=\"indefinite\"/></circle>"
           elif month in [3, 4, 5]:
-              season, emoji, bg, accent, tagline = "Spring Edition", "🌸", "062C1E", "6EE7B7", "🌸+Spring+Awakening+•+Fresh+Code+%26+Ideas"
+              season, emoji, bg1, bg2, accent, sub = "Spring Edition", "🌸", "#062C1E", "#065F46", "#6EE7B7", "Spring Awakening • Fresh Code & Ideas"
+              particles = ""
+              for i in range(30):
+                  x = random.randint(10, 890)
+                  dur = random.uniform(5, 10)
+                  delay = random.uniform(0, 5)
+                  particles += f"<ellipse cx=\"{x}\" cy=\"-10\" rx=\"6\" ry=\"3.5\" fill=\"#F9A8D4\" opacity=\"0.9\"><animate attributeName=\"cy\" from=\"-10\" to=\"210\" dur=\"{dur:.1f}s\" begin=\"{delay:.1f}s\" repeatCount=\"indefinite\"/><animate attributeName=\"cx\" values=\"{x};{x+35};{x-20};{x+25}\" dur=\"{dur:.1f}s\" begin=\"{delay:.1f}s\" repeatCount=\"indefinite\"/><animateTransform attributeName=\"transform\" type=\"rotate\" from=\"0 {x} 100\" to=\"360 {x} 100\" dur=\"{dur:.1f}s\" repeatCount=\"indefinite\"/></ellipse>"
           elif month in [6, 7, 8]:
-              season, emoji, bg, accent, tagline = "Summer Edition", "☀️", "1E1B4B", "FCD34D", "☀️+Summer+Energy+•+Building+High-Speed+Apps"
+              season, emoji, bg1, bg2, accent, sub = "Summer Edition", "☀️", "#1E1B4B", "#0369A1", "#FDE047", "Summer Energy • Building High-Speed Apps"
+              particles = "<circle cx=\"810\" cy=\"45\" r=\"28\" fill=\"#FACC15\" opacity=\"0.95\"><animate attributeName=\"r\" values=\"26;31;26\" dur=\"3s\" repeatCount=\"indefinite\"/></circle><circle cx=\"810\" cy=\"45\" r=\"44\" fill=\"#FDE047\" opacity=\"0.25\"><animate attributeName=\"r\" values=\"38;52;38\" dur=\"3s\" repeatCount=\"indefinite\"/></circle>"
+              for i in range(18):
+                  x = random.randint(20, 740)
+                  y = random.randint(20, 180)
+                  dur = random.uniform(2, 5)
+                  particles += f"<circle cx=\"{x}\" cy=\"{y}\" r=\"2\" fill=\"#FEF08A\" opacity=\"0.7\"><animate attributeName=\"opacity\" values=\"0.1;0.9;0.1\" dur=\"{dur:.1f}s\" repeatCount=\"indefinite\"/></circle>"
           else:
-              season, emoji, bg, accent, tagline = "Autumn Edition", "🍂", "27130C", "FDBA74", "🍂+Autumn+Focus+•+Crafting+Clean+Architecture"
+              season, emoji, bg1, bg2, accent, sub = "Autumn Edition", "🍂", "#27130C", "#7C2D12", "#FDBA74", "Autumn Focus • Crafting Clean Architecture"
+              colors = ["#F97316", "#EA580C", "#EAB308", "#DC2626"]
+              particles = ""
+              for i in range(30):
+                  x = random.randint(10, 890)
+                  c = colors[i % len(colors)]
+                  dur = random.uniform(5, 10)
+                  delay = random.uniform(0, 5)
+                  particles += f"<ellipse cx=\"{x}\" cy=\"-10\" rx=\"7\" ry=\"4\" fill=\"{c}\" opacity=\"0.9\"><animate attributeName=\"cy\" from=\"-10\" to=\"210\" dur=\"{dur:.1f}s\" begin=\"{delay:.1f}s\" repeatCount=\"indefinite\"/><animate attributeName=\"cx\" values=\"{x};{x+40};{x-25};{x+30}\" dur=\"{dur:.1f}s\" begin=\"{delay:.1f}s\" repeatCount=\"indefinite\"/><animateTransform attributeName=\"transform\" type=\"rotate\" from=\"0 {x} 100\" to=\"360 {x} 100\" dur=\"{dur:.1f}s\" repeatCount=\"indefinite\"/></ellipse>"
+
+          svg = f"""<svg width="900" height="200" viewBox="0 0 900 200" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="{bg1}"/>
+                <stop offset="100%" stop-color="{bg2}"/>
+              </linearGradient>
+            </defs>
+            <rect width="900" height="200" rx="14" fill="url(#bg)"/>
+            {particles}
+            <text x="450" y="92" font-family="Segoe UI, Ubuntu, sans-serif" font-size="36" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Hi there, I&apos;m Elbek Ortiqbayev 👋</text>
+            <text x="450" y="132" font-family="Consolas, monospace" font-size="18" font-weight="600" fill="{accent}" text-anchor="middle">{emoji} {sub}</text>
+          </svg>"""
+
+          with open("season-banner.svg", "w", encoding="utf-8") as f:
+              f.write(svg)
 
           try:
               url = "https://api.open-meteo.com/v1/forecast?latitude=40.1158&longitude=67.8422&current_weather=true"
@@ -40,15 +85,11 @@ jobs:
           except Exception:
               weather_text = f"{emoji} {season} • Jizzakh, Uzbekistan"
 
-          banner_url = f"https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=32&duration=3000&pause=1000&color={accent}&background={bg}&center=true&vCenter=true&width=900&height=110&lines=Hi+there%2C+I%27m+Elbek+Ortiqbayev+%F0%9F%91%8B;{tagline}"
-          badge_url = f"https://img.shields.io/badge/{urllib.parse.quote(weather_text)}-{bg}?style=for-the-badge"
+          badge_url = f"https://img.shields.io/badge/{urllib.parse.quote(weather_text)}-0B192C?style=for-the-badge"
 
           with open("README.md", "r", encoding="utf-8") as f:
               content = f.read()
 
-          content = re.sub(r"<!-- SEASON_BANNER_START -->.*?<!-- SEASON_BANNER_END -->",
-                           f"<!-- SEASON_BANNER_START -->\n  <img width=\"100%\" src=\"{banner_url}\" alt=\"Header Banner\" />\n  <!-- SEASON_BANNER_END -->",
-                           content, flags=re.S)
           content = re.sub(r"<!-- SEASON_WEATHER_START -->.*?<!-- SEASON_WEATHER_END -->",
                            f"<!-- SEASON_WEATHER_START -->\n    <img src=\"{badge_url}\" alt=\"Season & Weather\" />\n    <!-- SEASON_WEATHER_END -->",
                            content, flags=re.S)
@@ -61,5 +102,5 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add README.md
-          git diff --quiet && git diff --staged --quiet || (git commit -m "Update seasonal theme & weather" && git push)
+          git add season-banner.svg README.md
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Update animated seasonal banner & weather" && git push)
