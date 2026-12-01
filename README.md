@@ -1,14 +1,16 @@
-<!-- ASCII Neofetch Profile Card -->
+<!-- Animated Name & Surname Banner -->
 <div align="center">
-  <img width="100%" src="./neofetch-card.svg" alt="Elbek Ortiqbayev ASCII Neofetch" />
+  <a href="https://git.io/typing-svg">
+    <img width="100%" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=34&duration=3000&pause=1000&color=38BDF8&background=0D1117&center=true&vCenter=true&width=900&height=120&lines=Hi+there%2C+I'm+Elbek+Ortiqbayev+%F0%9F%91%8B;Frontend+%26+Backend+Developer;Building+AI-Powered+Web+Solutions;IT+Mentor+%40+ELBEK+Academy" alt="Elbek Ortiqbayev Animated Banner" />
+  </a>
 </div>
 
+<!-- Profile Views & Social Links -->
 <div align="center">
   <p align="center">
     <img src="https://komarev.com/ghpvc/?username=elbekrn&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
   </p>
 
-  <!-- Social Links -->
   <p align="center">
     <a href="https://t.me/elbekrn" target="_blank">
       <img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/>
@@ -23,6 +25,23 @@
       <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
     </a>
   </p>
+</div>
+
+---
+
+### 👨‍💻 About Me
+
+- 🔭 **Currently building:** AI-driven web platforms (**TEJAM AI**, **AI-Audit**) and modern web applications.
+- 🌱 **Focused on:** Scalable backend architectures with **PHP, Laravel & Python**, interactive frontends, and **AI API integrations**.
+- 👨‍🏫 **Teaching:** Leading **ELBEK Academy**, mentoring aspiring developers in Frontend & Web Development.
+- 💡 **Open to:** Freelance projects, Frontend & Backend engineering roles, and tech collaborations.
+
+---
+
+### 📈 Contribution Activity
+
+<div align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=elbekrn&theme=tokyo-night&bg_color=0D1117&color=7AA2F7&line=38BDF8&point=FFFFFF&area=true&hide_border=true" alt="Elbek's GitHub Activity Graph" />
 </div>
 
 ---
