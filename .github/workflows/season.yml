@@ -1,0 +1,65 @@
+name: Update Season & Weather
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+jobs:
+  update-season:
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Generate Seasonal Banner & Weather
+        run: |
+          python3 -c '
+          import datetime, urllib.request, json, re
+
+          month = datetime.datetime.utcnow().month
+          if month in [12, 1, 2]:
+              season, emoji, bg, accent, tagline = "Winter Edition", "❄️", "0B192C", "7DD3FC", "❄️+Winter+Vibes+•+Coding+in+the+Cold"
+          elif month in [3, 4, 5]:
+              season, emoji, bg, accent, tagline = "Spring Edition", "🌸", "062C1E", "6EE7B7", "🌸+Spring+Awakening+•+Fresh+Code+%26+Ideas"
+          elif month in [6, 7, 8]:
+              season, emoji, bg, accent, tagline = "Summer Edition", "☀️", "1E1B4B", "FCD34D", "☀️+Summer+Energy+•+Building+High-Speed+Apps"
+          else:
+              season, emoji, bg, accent, tagline = "Autumn Edition", "🍂", "27130C", "FDBA74", "🍂+Autumn+Focus+•+Crafting+Clean+Architecture"
+
+          try:
+              url = "https://api.open-meteo.com/v1/forecast?latitude=40.1158&longitude=67.8422&current_weather=true"
+              data = json.loads(urllib.request.urlopen(url, timeout=10).read().decode())
+              temp = round(data["current_weather"]["temperature"])
+              weather_text = f"{emoji} {season} • Jizzakh, Uzbekistan: {temp}°C"
+          except Exception:
+              weather_text = f"{emoji} {season} • Jizzakh, Uzbekistan"
+
+          banner_url = f"https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=32&duration=3000&pause=1000&color={accent}&background={bg}&center=true&vCenter=true&width=900&height=110&lines=Hi+there%2C+I%27m+Elbek+Ortiqbayev+%F0%9F%91%8B;{tagline}"
+          badge_url = f"https://img.shields.io/badge/{urllib.parse.quote(weather_text)}-{bg}?style=for-the-badge"
+
+          with open("README.md", "r", encoding="utf-8") as f:
+              content = f.read()
+
+          content = re.sub(r"<!-- SEASON_BANNER_START -->.*?<!-- SEASON_BANNER_END -->",
+                           f"<!-- SEASON_BANNER_START -->\n  <img width=\"100%\" src=\"{banner_url}\" alt=\"Header Banner\" />\n  <!-- SEASON_BANNER_END -->",
+                           content, flags=re.S)
+          content = re.sub(r"<!-- SEASON_WEATHER_START -->.*?<!-- SEASON_WEATHER_END -->",
+                           f"<!-- SEASON_WEATHER_START -->\n    <img src=\"{badge_url}\" alt=\"Season & Weather\" />\n    <!-- SEASON_WEATHER_END -->",
+                           content, flags=re.S)
+
+          with open("README.md", "w", encoding="utf-8") as f:
+              f.write(content)
+          '
+
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Update seasonal theme & weather" && git push)
