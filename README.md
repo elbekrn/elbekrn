@@ -40,14 +40,7 @@
 ### 🛠️ Tech Stack & Tools
 
 <div align="center">
-  <p><strong>Backend & Database</strong></p>
-  <img src="https://skillicons.dev/icons?i=php,laravel,python,nodejs,mysql&theme=dark" alt="Backend & Database" />
-
-  <p><strong>Frontend & UI</strong></p>
-  <img src="https://skillicons.dev/icons?i=js,html,css,bootstrap&theme=dark" alt="Frontend & UI" />
-
-  <p><strong>Tools & OS</strong></p>
-  <img src="https://skillicons.dev/icons?i=git,github,linux&theme=dark" alt="Tools & OS" />
+  <img src="https://skillicons.dev/icons?i=php,laravel,python,nodejs,mysql,js,html,css,bootstrap,git,github,linux&perline=12&theme=dark" alt="Tech Stack & Tools" />
 </div>
 
 ---
