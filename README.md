@@ -7,10 +7,22 @@
 
 <!-- Modern Social Buttons & Profile Views -->
 <div align="center">
-  <a href="https://t.me/elbekrn" target="_blank"><img src="https://custom-icon-badges.demolab.com/badge/Telegram-0D1117?style=for-the-badge&logo=telegram&logoColor=2CA5E0" alt="Telegram" /></a>&nbsp;&nbsp;
-  <a href="https://linkedin.com/in/elbekrn" target="_blank"><img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>&nbsp;&nbsp;
-  <a href="https://elbekrn.vercel.app" target="_blank"><img src="https://custom-icon-badges.demolab.com/badge/Portfolio-0D1117?style=for-the-badge&logo=globe&logoColor=38BDF8" alt="Portfolio" /></a>&nbsp;&nbsp;
-  <a href="mailto:elbekortiqboyev@gmail.com"><img src="https://custom-icon-badges.demolab.com/badge/Gmail-0D1117?style=for-the-badge&logo=mail&logoColor=EA4335" alt="Gmail" /></a>&nbsp;&nbsp;
+  <a href="https://t.me/elbekrn" target="_blank">
+    <img src="https://custom-icon-badges.demolab.com/badge/Telegram-0D1117?style=for-the-badge&logo=telegram&logoColor=2CA5E0" alt="Telegram" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://linkedin.com/in/elbekrn" target="_blank">
+    <img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://elbekrn.vercel.app" target="_blank">
+    <img src="https://custom-icon-badges.demolab.com/badge/Portfolio-0D1117?style=for-the-badge&logo=globe&logoColor=38BDF8" alt="Portfolio" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="mailto:elbekortiqboyev@gmail.com">
+    <img src="https://custom-icon-badges.demolab.com/badge/Gmail-0D1117?style=for-the-badge&logo=mail&logoColor=EA4335" alt="Gmail" />
+  </a>
+  &nbsp;&nbsp;
   <img src="https://komarev.com/ghpvc/?username=elbekrn&label=Views&color=0D1117&style=for-the-badge" alt="Profile Views" />
 </div>
 
@@ -32,19 +44,18 @@
 
 ---
 
-<!-- Pac-Man Contribution Graph -->
+<!-- Custom GIF Showcase -->
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/elbekrn/elbekrn/output/pacman-contribution-graph-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/elbekrn/elbekrn/output/pacman-contribution-graph.svg">
-    <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/elbekrn/elbekrn/output/pacman-contribution-graph.svg">
-  </picture>
+  <img src="./your-animation.gif" alt="Custom GIF Showcase" width="700" />
 </div>
 
 ---
 
-### 📈 Contribution Activity & Analytics
-
+<!-- Pac-Man Contribution Graph -->
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=elbekrn&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</div>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/elbekrn/elbekrn/output/pacman-contribution-graph-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/elbekrn/elbekrn/output/pacman-contribution-graph.svg" />
+    <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/elbekrn/elbekrn/output/pacman-contribution-graph.svg" />
+  </picture>
+</div><img width="1664" height="936" alt="ascii-magic-2" src="https://github.com/user-attachments/assets/8e5b0262-193d-4318-a998-c2d55cf5f7ac" />
