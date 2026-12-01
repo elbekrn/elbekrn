@@ -1,6 +1,5 @@
 <!-- Header Banner -->
 <div align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg" style="display:none;" />
   <img width="100%" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=34&duration=3000&pause=1000&color=38BDF8&background=0F172A&center=true&vCenter=true&width=900&height=110&lines=Hi+there%2C+I'm+Elbek+Ortiqbayev+%F0%9F%91%8B;Frontend+%26+Backend+Developer+%7C+AI+Solutions" alt="Header Banner" />
 </div>
 
@@ -39,17 +38,6 @@
 - 🌱 **Focused on:** Scalable backend architectures with **PHP, Laravel & Python**, interactive frontends, and **AI API integrations**.
 - 👨‍🏫 **Teaching:** Leading **ELBEK Academy**, mentoring aspiring developers in Frontend & Web Development.
 - 💡 **Open to:** Freelance projects, Frontend & Backend engineering roles, and tech collaborations.
-
----
-
-<!-- Pac-Man Contribution Graph -->
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/elbekrn/elbekrn/output/pacman-contribution-graph-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/elbekrn/elbekrn/output/pacman-contribution-graph.svg">
-    <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/elbekrn/elbekrn/output/pacman-contribution-graph.svg">
-  </picture>
-</div>
 
 ---
 
