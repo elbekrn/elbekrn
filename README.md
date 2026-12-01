@@ -37,14 +37,6 @@
 
 ---
 
-### 📈 Contribution Activity & Analytics
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=elbekrn&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</div>
-
----
-
 <!-- Pac-Man Contribution Graph -->
 <div align="center">
   <picture>
@@ -52,6 +44,14 @@
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/elbekrn/elbekrn/output/pacman-contribution-graph.svg">
     <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/elbekrn/elbekrn/output/pacman-contribution-graph.svg">
   </picture>
+</div>
+
+---
+
+### 📈 Contribution Activity & Analytics
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=elbekrn&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
 
 ---
