@@ -1,10 +1,16 @@
+<!-- Wave Header Banner -->
 <div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:38BDF8&height=180&section=header&text=Elbek%20Ortiqbayev&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Frontend%20%26%20Backend%20Developer%20%7C%20AI%20Solutions&descAlignY=58&descSize=18" alt="Header Banner" />
+</div>
 
-  <h2>Hi there, I'm Elbek Ortiqbayev 👋</h2>
+<!-- Typing Animation & Profile Views -->
+<div align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Building+Scalable+Web+Applications;PHP+%7C+Laravel+%7C+Python+%7C+JavaScript;Integrating+Practical+AI+Solutions;IT+Mentor+%40+ELBEK+Academy" alt="Typing SVG" />
+  </a>
 
   <p align="center">
-    <strong>Frontend & Backend Developer</strong> & <strong>IT Mentor</strong> based in Uzbekistan 🇺🇿<br/>
-    Crafting scalable web applications, modern UI/UX experiences, and practical AI integrations.
+    <img src="https://komarev.com/ghpvc/?username=elbekrn&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
   </p>
 
   <!-- Social Links -->
@@ -22,7 +28,6 @@
       <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
     </a>
   </p>
-
 </div>
 
 ---
@@ -77,4 +82,9 @@
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=elbekrn&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</div>
+
+<!-- Wave Footer Banner -->
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,50:1E3A8A,100:0F172A&height=100&section=footer" alt="Footer Banner" />
 </div>
