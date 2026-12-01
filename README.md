@@ -1,12 +1,13 @@
-<!-- Wave Header Banner -->
+<!-- Header Banner -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:38BDF8&height=180&section=header&text=Elbek%20Ortiqbayev&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Frontend%20%26%20Backend%20Developer%20%7C%20AI%20Solutions&descAlignY=58&descSize=18" alt="Header Banner" />
+  <img width="100%" src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg" style="display:none;" />
+  <img width="100%" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=34&duration=3000&pause=1000&color=38BDF8&background=0F172A&center=true&vCenter=true&width=900&height=110&lines=Hi+there%2C+I'm+Elbek+Ortiqbayev+%F0%9F%91%8B;Frontend+%26+Backend+Developer+%7C+AI+Solutions" alt="Header Banner" />
 </div>
 
 <!-- Typing Animation & Profile Views -->
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Building+Scalable+Web+Applications;PHP+%7C+Laravel+%7C+Python+%7C+JavaScript;Integrating+Practical+AI+Solutions;IT+Mentor+%40+ELBEK+Academy" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=94A3B8&center=true&vCenter=true&width=600&lines=Building+Scalable+Web+Applications;PHP+%7C+Laravel+%7C+Python+%7C+JavaScript;Integrating+Practical+AI+Solutions;IT+Mentor+%40+ELBEK+Academy" alt="Typing SVG" />
   </a>
 
   <p align="center">
@@ -82,9 +83,4 @@
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=elbekrn&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</div>
-
-<!-- Wave Footer Banner -->
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,50:1E3A8A,100:0F172A&height=100&section=footer" alt="Footer Banner" />
 </div>
