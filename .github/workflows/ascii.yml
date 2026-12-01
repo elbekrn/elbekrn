@@ -1,0 +1,128 @@
+name: Generate ASCII Profile Card
+
+on:
+  schedule:
+    - cron: "0 */12 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+jobs:
+  build-ascii:
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install Pillow
+        run: pip install pillow
+
+      - name: Generate ASCII Neofetch SVG from GitHub Avatar
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 -c '
+          import urllib.request, json, os, html
+          from PIL import Image, ImageEnhance
+          import io
+
+          req = urllib.request.Request("https://api.github.com/users/elbekrn", headers={"User-Agent": "Mozilla/5.0"})
+          user_data = json.loads(urllib.request.urlopen(req).read().decode())
+          repos = user_data.get("public_repos", 0)
+          followers = user_data.get("followers", 0)
+
+          req_repos = urllib.request.Request("https://api.github.com/users/elbekrn/repos?per_page=100", headers={"User-Agent": "Mozilla/5.0"})
+          repos_data = json.loads(urllib.request.urlopen(req_repos).read().decode())
+          stars = sum(r.get("stargazers_count", 0) for r in repos_data)
+
+          avatar_url = user_data.get("avatar_url")
+          img_bytes = urllib.request.urlopen(avatar_url).read()
+          img = Image.open(io.BytesIO(img_bytes)).convert("L")
+          img = ImageEnhance.Contrast(img).enhance(1.6)
+          img = ImageEnhance.Brightness(img).enhance(1.1)
+
+          width, height = 46, 26
+          img = img.resize((width, height))
+          chars = " .:-=+*#%@"
+
+          ascii_lines = []
+          for y in range(height):
+              line = ""
+              for x in range(width):
+                  pixel = img.getpixel((x, y))
+                  idx = int(pixel / 256 * len(chars))
+                  idx = min(idx, len(chars) - 1)
+                  line += chars[idx]
+              ascii_lines.append(line)
+
+          info = [
+              ("title", "elbekrn@github", ""),
+              ("sep", "----------------------------------------------", ""),
+              ("kv", "Role", "Frontend & Backend Developer | IT Mentor"),
+              ("kv", "Host", "ELBEK Academy • Jizzakh, Uzbekistan"),
+              ("kv", "OS", "Windows 10 Pro, Kali Linux"),
+              ("kv", "IDE", "VS Code, OpenCode CLI"),
+              ("space", "", ""),
+              ("kv", "Backend", "PHP, Laravel, Python, Node.js, REST API"),
+              ("kv", "Frontend", "JavaScript, HTML5, CSS3, SCSS, Bootstrap"),
+              ("kv", "Database", "MySQL, SQL, Git, Vercel"),
+              ("kv", "Building", "TEJAM AI, AI-Audit"),
+              ("space", "", ""),
+              ("sec", "Contact", ""),
+              ("kv", "Email", "elbekortiqboyev@gmail.com"),
+              ("kv", "Portfolio", "elbekrn.vercel.app"),
+              ("kv", "GitHub", "github.com/elbekrn"),
+              ("space", "", ""),
+              ("sec", "GitHub Stats", ""),
+              ("stats", f"Repos: {repos}  |  Stars: {stars}  |  Followers: {followers}", "")
+          ]
+
+          svg_parts = [
+              "<svg width=\"920\" height=\"430\" viewBox=\"0 0 920 430\" xmlns=\"http://www.w3.org/2000/svg\">",
+              "<rect width=\"920\" height=\"430\" rx=\"14\" fill=\"#0D1117\" stroke=\"#30363D\" stroke-width=\"1.5\"/>",
+              "<circle cx=\"24\" cy=\"22\" r=\"6\" fill=\"#FF5F56\"/>",
+              "<circle cx=\"44\" cy=\"22\" r=\"6\" fill=\"#FFBD2E\"/>",
+              "<circle cx=\"64\" cy=\"22\" r=\"6\" fill=\"#27C93F\"/>",
+              "<text x=\"460\" y=\"26\" font-family=\"Consolas, monospace\" font-size=\"12\" fill=\"#8B949E\" text-anchor=\"middle\">elbekrn — neofetch</text>"
+          ]
+
+          for i, line in enumerate(ascii_lines):
+              y_pos = 58 + i * 13.5
+              escaped = html.escape(line)
+              svg_parts.append(f"<text x=\"28\" y=\"{y_pos:.1f}\" font-family=\"Consolas, monospace\" font-size=\"11.5\" fill=\"#C9D1D9\" xml:space=\"preserve\">{escaped}</text>")
+
+          for i, item in enumerate(info):
+              y_pos = 62 + i * 18.5
+              kind, k, v = item
+              if kind == "title":
+                  svg_parts.append(f"<text x=\"395\" y=\"{y_pos:.1f}\" font-family=\"Consolas, monospace\" font-size=\"14\" font-weight=\"bold\" fill=\"#58A6FF\">{html.escape(k)}</text>")
+              elif kind == "sep":
+                  svg_parts.append(f"<text x=\"395\" y=\"{y_pos:.1f}\" font-family=\"Consolas, monospace\" font-size=\"13\" fill=\"#484F58\">{html.escape(k)}</text>")
+              elif kind == "sec":
+                  svg_parts.append(f"<text x=\"395\" y=\"{y_pos:.1f}\" font-family=\"Consolas, monospace\" font-size=\"13.5\" font-weight=\"bold\" fill=\"#3FB950\">- {html.escape(k)} -</text>")
+              elif kind == "stats":
+                  svg_parts.append(f"<text x=\"395\" y=\"{y_pos:.1f}\" font-family=\"Consolas, monospace\" font-size=\"13\" font-weight=\"bold\" fill=\"#D2A8FF\">{html.escape(k)}</text>")
+              elif kind == "kv":
+                  dots = "." * max(2, 16 - len(k))
+                  svg_parts.append(
+                      f"<text x=\"395\" y=\"{y_pos:.1f}\" font-family=\"Consolas, monospace\" font-size=\"13\">"
+                      f"<tspan fill=\"#FFA657\" font-weight=\"bold\">{html.escape(k)}</tspan>"
+                      f"<tspan fill=\"#484F58\"> {dots} </tspan>"
+                      f"<tspan fill=\"#79C0FF\">{html.escape(v)}</tspan>"
+                      f"</text>"
+                  )
+
+          svg_parts.append("</svg>")
+          with open("neofetch-card.svg", "w", encoding="utf-8") as f:
+              f.write("\n".join(svg_parts))
+          '
+
+      - name: Commit ASCII Card
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add neofetch-card.svg
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Update ASCII Neofetch profile card" && git push)
