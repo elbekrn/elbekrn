@@ -1,8 +1,6 @@
 <!-- Header Banner -->
 <div align="center">
-  <!-- SEASON_BANNER_START -->
-  <img width="100%" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=32&duration=3000&pause=1000&color=7DD3FC&background=0B192C&center=true&vCenter=true&width=900&height=110&lines=Hi+there%2C+I%27m+Elbek+Ortiqbayev+%F0%9F%91%8B;❄️+Winter+Vibes+•+Coding+in+the+Cold" alt="Header Banner" />
-  <!-- SEASON_BANNER_END -->
+  <img width="100%" src="./season-banner.svg" alt="Seasonal Animated Banner" />
 </div>
 
 <!-- Typing Animation, Season Weather & Profile Views -->
@@ -13,7 +11,7 @@
 
   <p align="center">
     <!-- SEASON_WEATHER_START -->
-    <img src="https://img.shields.io/badge/%E2%9D%84%EF%B8%8F%20Winter%20Edition%20%E2%80%A2%20Jizzakh%2C%20Uzbekistan%3A%209%C2%B0C-0B192C?style=for-the-badge" alt="Season & Weather" />
+    <img src="https://img.shields.io/badge/%E2%9D%84%EF%B8%8F%20Winter%20Edition%20%E2%80%A2%20Jizzakh%2C%20Uzbekistan-0B192C?style=for-the-badge" alt="Season & Weather" />
     <!-- SEASON_WEATHER_END -->
     <img src="https://komarev.com/ghpvc/?username=elbekrn&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
   </p>
