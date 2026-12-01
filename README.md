@@ -3,7 +3,7 @@
   <h2>Hi there, I'm Elbek Ortiqbayev 👋</h2>
 
   <p align="center">
-    <strong>Full Stack Developer</strong> & <strong>IT Mentor</strong> based in Uzbekistan 🇺🇿<br/>
+    <strong>Frontend & Backend Developer</strong> & <strong>IT Mentor</strong> based in Uzbekistan 🇺🇿<br/>
     Crafting scalable web applications, modern UI/UX experiences, and practical AI integrations.
   </p>
 
@@ -29,10 +29,10 @@
 
 ### 👨‍💻 About Me
 
-- 🔭 **Currently building:** AI-driven web platforms (**TEJAM AI**, **AI-Audit**) and modern full-stack applications.
+- 🔭 **Currently building:** AI-driven web platforms (**TEJAM AI**, **AI-Audit**) and modern web applications.
 - 🌱 **Focused on:** Scalable backend architectures with **PHP, Laravel & Python**, interactive frontends, and **AI API integrations**.
 - 👨‍🏫 **Teaching:** Leading **ELBEK Academy**, mentoring aspiring developers in Frontend & Web Development.
-- 💡 **Open to:** Freelance projects, full-stack engineering roles, and tech collaborations.
+- 💡 **Open to:** Freelance projects, Frontend & Backend engineering roles, and tech collaborations.
 
 ---
 
