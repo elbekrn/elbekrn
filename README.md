@@ -37,25 +37,6 @@
 
 ---
 
-<!-- Pac-Man Contribution Graph -->
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/elbekrn/elbekrn/output/pacman-contribution-graph-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/elbekrn/elbekrn/output/pacman-contribution-graph.svg">
-    <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/elbekrn/elbekrn/output/pacman-contribution-graph.svg">
-  </picture>
-</div>
-
----
-
-### 📈 Contribution Activity & Analytics
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=elbekrn&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</div>
-
----
-
 ### 🛠️ Tech Stack & Tools
 
 #### **Backend & AI**
@@ -79,3 +60,22 @@
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+
+---
+
+<!-- Pac-Man Contribution Graph -->
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/elbekrn/elbekrn/output/pacman-contribution-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/elbekrn/elbekrn/output/pacman-contribution-graph.svg">
+    <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/elbekrn/elbekrn/output/pacman-contribution-graph.svg">
+  </picture>
+</div>
+
+---
+
+### 📈 Contribution Activity & Analytics
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=elbekrn&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</div>
