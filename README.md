@@ -39,27 +39,16 @@
 
 ### 🛠️ Tech Stack & Tools
 
-#### **Backend & AI**
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![NodeJS](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-02569B?style=for-the-badge&logo=fastapi&logoColor=white)
-![AI Integration](https://img.shields.io/badge/AI_&_LLMs-412991?style=for-the-badge&logo=openai&logoColor=white)
+<div align="center">
+  <p><strong>Backend & Database</strong></p>
+  <img src="https://skillicons.dev/icons?i=php,laravel,python,nodejs,mysql&theme=dark" alt="Backend & Database" />
 
-#### **Frontend & UI**
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![SCSS](https://img.shields.io/badge/SCSS-CC6699?style=for-the-badge&logo=sass&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+  <p><strong>Frontend & UI</strong></p>
+  <img src="https://skillicons.dev/icons?i=js,html,css,bootstrap&theme=dark" alt="Frontend & UI" />
 
-#### **Database, DevOps & Security**
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+  <p><strong>Tools & OS</strong></p>
+  <img src="https://skillicons.dev/icons?i=git,github,linux&theme=dark" alt="Tools & OS" />
+</div>
 
 ---
 
