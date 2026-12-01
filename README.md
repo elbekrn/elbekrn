@@ -1,3 +1,10 @@
+<img width="1664" height="936" alt="ascii-magic-6" src="https://github.com/user-attachments/assets/7a68b265-f533-42e2-a5b7-1d65ba46cdba" />
+
+
+
+
+
+
 <!-- Minimalist Animated Name & Surname Banner -->
 <div align="center">
   <a href="https://git.io/typing-svg">
