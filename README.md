@@ -1,10 +1,3 @@
-<img width="1664" height="936" alt="ascii-magic-6" src="https://github.com/user-attachments/assets/7a68b265-f533-42e2-a5b7-1d65ba46cdba" />
-
-
-
-
-
-
 <!-- Minimalist Animated Name & Surname Banner -->
 <div align="center">
   <a href="https://git.io/typing-svg">
@@ -65,4 +58,4 @@
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/elbekrn/elbekrn/output/pacman-contribution-graph.svg" />
     <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/elbekrn/elbekrn/output/pacman-contribution-graph.svg" />
   </picture>
-</div><img width="1664" height="936" alt="ascii-magic-2" src="https://github.com/user-attachments/assets/8e5b0262-193d-4318-a998-c2d55cf5f7ac" />
+</div>
