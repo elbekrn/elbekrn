@@ -11,7 +11,7 @@
 
   <p align="center">
     <!-- SEASON_WEATHER_START -->
-    <img src="https://img.shields.io/badge/%E2%9D%84%EF%B8%8F%20Winter%20Edition%20%E2%80%A2%20Jizzakh%2C%20Uzbekistan-0B192C?style=for-the-badge" alt="Season & Weather" />
+    <img src="https://img.shields.io/badge/%E2%9D%84%EF%B8%8F%20Winter%20Edition%20%E2%80%A2%20Jizzakh%2C%20Uzbekistan%3A%209%C2%B0C-0B192C?style=for-the-badge" alt="Season & Weather" />
     <!-- SEASON_WEATHER_END -->
     <img src="https://komarev.com/ghpvc/?username=elbekrn&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
   </p>
