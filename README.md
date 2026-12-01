@@ -1,11 +1,6 @@
 <div align="center">
 
-  <!-- Pac-Man Contribution Graph -->
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/elbekrn/elbekrn/output/pacman-contribution-graph-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/elbekrn/elbekrn/output/pacman-contribution-graph.svg">
-    <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/elbekrn/elbekrn/output/pacman-contribution-graph.svg">
-  </picture>
+  <h2>Hi there, I'm Elbek Ortiqbayev 👋</h2>
 
   <p align="center">
     <strong>Full Stack Developer</strong> & <strong>IT Mentor</strong> based in Uzbekistan 🇺🇿<br/>
@@ -38,6 +33,17 @@
 - 🌱 **Focused on:** Scalable backend architectures with **PHP, Laravel & Python**, interactive frontends, and **AI API integrations**.
 - 👨‍🏫 **Teaching:** Leading **ELBEK Academy**, mentoring aspiring developers in Frontend & Web Development.
 - 💡 **Open to:** Freelance projects, full-stack engineering roles, and tech collaborations.
+
+---
+
+<!-- Pac-Man Contribution Graph -->
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/elbekrn/elbekrn/output/pacman-contribution-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/elbekrn/elbekrn/output/pacman-contribution-graph.svg">
+    <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/elbekrn/elbekrn/output/pacman-contribution-graph.svg">
+  </picture>
+</div>
 
 ---
 
