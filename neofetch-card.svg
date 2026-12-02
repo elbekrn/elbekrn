@@ -4,32 +4,32 @@
 <circle cx="44" cy="22" r="6" fill="#FFBD2E"/>
 <circle cx="64" cy="22" r="6" fill="#27C93F"/>
 <text x="460" y="26" font-family="Consolas, monospace" font-size="12" fill="#8B949E" text-anchor="middle">elbekrn — neofetch</text>
-<text x="28" y="58.0" font-family="Consolas, monospace" font-size="11.5" fill="#C9D1D9" xml:space="preserve">                                              </text>
-<text x="28" y="71.5" font-family="Consolas, monospace" font-size="11.5" fill="#C9D1D9" xml:space="preserve">                                              </text>
-<text x="28" y="85.0" font-family="Consolas, monospace" font-size="11.5" fill="#C9D1D9" xml:space="preserve">                                              </text>
-<text x="28" y="98.5" font-family="Consolas, monospace" font-size="11.5" fill="#C9D1D9" xml:space="preserve">                                              </text>
-<text x="28" y="112.0" font-family="Consolas, monospace" font-size="11.5" fill="#C9D1D9" xml:space="preserve">               .............. .               </text>
-<text x="28" y="125.5" font-family="Consolas, monospace" font-size="11.5" fill="#C9D1D9" xml:space="preserve">        ...  .....................            </text>
-<text x="28" y="139.0" font-family="Consolas, monospace" font-size="11.5" fill="#C9D1D9" xml:space="preserve">      ................................        </text>
-<text x="28" y="152.5" font-family="Consolas, monospace" font-size="11.5" fill="#C9D1D9" xml:space="preserve">   .............................              </text>
-<text x="28" y="166.0" font-family="Consolas, monospace" font-size="11.5" fill="#C9D1D9" xml:space="preserve"> ...........:.:::::::.::--...--.-=:-.-.-=..==:</text>
-<text x="28" y="179.5" font-family="Consolas, monospace" font-size="11.5" fill="#C9D1D9" xml:space="preserve"> ..........*@--::......:++%::%***-=%*%#+=%%+-@</text>
-<text x="28" y="193.0" font-family="Consolas, monospace" font-size="11.5" fill="#C9D1D9" xml:space="preserve">..........=%*#:          .*.-*#+*+=*-*=++=-+++</text>
-<text x="28" y="206.5" font-family="Consolas, monospace" font-size="11.5" fill="#C9D1D9" xml:space="preserve">..........::.-: .. ..     ...::.::...:.:....: </text>
-<text x="28" y="220.0" font-family="Consolas, monospace" font-size="11.5" fill="#C9D1D9" xml:space="preserve">.............:-*+--=*=-=-.+++**+*++==+++=====.</text>
-<text x="28" y="233.5" font-family="Consolas, monospace" font-size="11.5" fill="#C9D1D9" xml:space="preserve">..     ...::.:+#*#%**##*+.:::............... .</text>
-<text x="28" y="247.0" font-family="Consolas, monospace" font-size="11.5" fill="#C9D1D9" xml:space="preserve">==.    ...::.:+##=*#**#**::::::...............</text>
-<text x="28" y="260.5" font-family="Consolas, monospace" font-size="11.5" fill="#C9D1D9" xml:space="preserve">==+==- ........:*#+*++++#=:::::::.............</text>
-<text x="28" y="274.0" font-family="Consolas, monospace" font-size="11.5" fill="#C9D1D9" xml:space="preserve">=+=+*+ ........::#%=--=*+: :-::::::::.........</text>
-<text x="28" y="287.5" font-family="Consolas, monospace" font-size="11.5" fill="#C9D1D9" xml:space="preserve">==-===::..:...:::::  :::.    .::::::::........</text>
-<text x="28" y="301.0" font-family="Consolas, monospace" font-size="11.5" fill="#C9D1D9" xml:space="preserve">=+++=+*-..::::...                  .::........</text>
-<text x="28" y="314.5" font-family="Consolas, monospace" font-size="11.5" fill="#C9D1D9" xml:space="preserve">  ++-=%+.:::.                       :::.......</text>
-<text x="28" y="328.0" font-family="Consolas, monospace" font-size="11.5" fill="#C9D1D9" xml:space="preserve">-::@#%@+..::                        .:::......</text>
-<text x="28" y="341.5" font-family="Consolas, monospace" font-size="11.5" fill="#C9D1D9" xml:space="preserve">+*:@@@@*.::.                        .::.......</text>
-<text x="28" y="355.0" font-family="Consolas, monospace" font-size="11.5" fill="#C9D1D9" xml:space="preserve">*=+%++@* :=.                        .::.......</text>
-<text x="28" y="368.5" font-family="Consolas, monospace" font-size="11.5" fill="#C9D1D9" xml:space="preserve">#-..:-*- :.                  .      .::.......</text>
-<text x="28" y="382.0" font-family="Consolas, monospace" font-size="11.5" fill="#C9D1D9" xml:space="preserve">%*..  #*.-.                    --    :........</text>
-<text x="28" y="395.5" font-family="Consolas, monospace" font-size="11.5" fill="#C9D1D9" xml:space="preserve">%*=:  =*+-.                   +%-   .:........</text>
+<text x="28" y="58.0" font-family="Consolas, monospace" font-size="11.5" fill="#C9D1D9" xml:space="preserve">=-----                      :%%%%%%%%%%%%%%%%%</text>
+<text x="28" y="71.5" font-family="Consolas, monospace" font-size="11.5" fill="#C9D1D9" xml:space="preserve">===---:..                   :@%%%%%%%%%%%%%%%%</text>
+<text x="28" y="85.0" font-family="Consolas, monospace" font-size="11.5" fill="#C9D1D9" xml:space="preserve">====---==---::..            :@@%%%%@@%%%%%%%%%</text>
+<text x="28" y="98.5" font-family="Consolas, monospace" font-size="11.5" fill="#C9D1D9" xml:space="preserve">+=====++++======---::.      :@@@@@@@@@@@@@@@%%</text>
+<text x="28" y="112.0" font-family="Consolas, monospace" font-size="11.5" fill="#C9D1D9" xml:space="preserve">++====*###-:+++++++++++=:.  -@@@@@@@@@@@@@@@@@</text>
+<text x="28" y="125.5" font-family="Consolas, monospace" font-size="11.5" fill="#C9D1D9" xml:space="preserve">++++==%*::-=*#****##%%#*+-:.=@@@@@@@@@@@@@@@@@</text>
+<text x="28" y="139.0" font-family="Consolas, monospace" font-size="11.5" fill="#C9D1D9" xml:space="preserve">++=++=%@= :@***%%%@@@@@%*=-:=%%@@@@@@@@@@@@@@@</text>
+<text x="28" y="152.5" font-family="Consolas, monospace" font-size="11.5" fill="#C9D1D9" xml:space="preserve">== :++%--*:@+**@@@@@@@@@%-:=: --+@@@@@@@@@@@@@</text>
+<text x="28" y="166.0" font-family="Consolas, monospace" font-size="11.5" fill="#C9D1D9" xml:space="preserve">=:-+++%.=*+@++***+##%@@@-  .:+-  =***++===---:</text>
+<text x="28" y="179.5" font-family="Consolas, monospace" font-size="11.5" fill="#C9D1D9" xml:space="preserve">=-=**+##=-+@+*#=+=+*+*@#   .%@*              .</text>
+<text x="28" y="193.0" font-family="Consolas, monospace" font-size="11.5" fill="#C9D1D9" xml:space="preserve">+::=+**%@@@@@@@@@@@@@%@%. ..+=..           .=#</text>
+<text x="28" y="206.5" font-family="Consolas, monospace" font-size="11.5" fill="#C9D1D9" xml:space="preserve">**+=**++**##%#%%%%%%%%@#+=#*%***-        ...--</text>
+<text x="28" y="220.0" font-family="Consolas, monospace" font-size="11.5" fill="#C9D1D9" xml:space="preserve">*=-+**++==**++*#*###*##*+=+*=:=-.         .   </text>
+<text x="28" y="233.5" font-family="Consolas, monospace" font-size="11.5" fill="#C9D1D9" xml:space="preserve">*-:+++++==****=*#-####**+==++=-:              </text>
+<text x="28" y="247.0" font-family="Consolas, monospace" font-size="11.5" fill="#C9D1D9" xml:space="preserve">#*==. ==+***#%+.: :=#**+:::-:..:         ::.:.</text>
+<text x="28" y="260.5" font-family="Consolas, monospace" font-size="11.5" fill="#C9D1D9" xml:space="preserve">**++=====++****:   +**=:                 -+++*</text>
+<text x="28" y="274.0" font-family="Consolas, monospace" font-size="11.5" fill="#C9D1D9" xml:space="preserve">******--===++*-.   .... .            .. .+*=-#</text>
+<text x="28" y="287.5" font-family="Consolas, monospace" font-size="11.5" fill="#C9D1D9" xml:space="preserve">******--====++=.  :. . .            ..   :+-=*</text>
+<text x="28" y="301.0" font-family="Consolas, monospace" font-size="11.5" fill="#C9D1D9" xml:space="preserve">******:---===--:        .                 :=+.</text>
+<text x="28" y="314.5" font-family="Consolas, monospace" font-size="11.5" fill="#C9D1D9" xml:space="preserve">******-:--------:                          -=.</text>
+<text x="28" y="328.0" font-family="Consolas, monospace" font-size="11.5" fill="#C9D1D9" xml:space="preserve">******-:--------:                          -- </text>
+<text x="28" y="341.5" font-family="Consolas, monospace" font-size="11.5" fill="#C9D1D9" xml:space="preserve">++++++-:-----:::=.                         .-=</text>
+<text x="28" y="355.0" font-family="Consolas, monospace" font-size="11.5" fill="#C9D1D9" xml:space="preserve">+++===::::.     =                   +=      .-</text>
+<text x="28" y="368.5" font-family="Consolas, monospace" font-size="11.5" fill="#C9D1D9" xml:space="preserve">-::--=      ...:-                 .+#*.     ..</text>
+<text x="28" y="382.0" font-family="Consolas, monospace" font-size="11.5" fill="#C9D1D9" xml:space="preserve">++****. .....:::.       -*+-::....*%*#*       </text>
+<text x="28" y="395.5" font-family="Consolas, monospace" font-size="11.5" fill="#C9D1D9" xml:space="preserve">******. ..::::--        *%%@%%%%%%%%%##:      </text>
 <text x="395" y="62.0" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#58A6FF">elbekrn@github</text>
 <text x="395" y="80.5" font-family="Consolas, monospace" font-size="13" fill="#484F58">----------------------------------------------</text>
 <text x="395" y="99.0" font-family="Consolas, monospace" font-size="13"><tspan fill="#FFA657" font-weight="bold">Role</tspan><tspan fill="#484F58"> ............ </tspan><tspan fill="#79C0FF">Frontend &amp; Backend Developer | IT Mentor</tspan></text>
